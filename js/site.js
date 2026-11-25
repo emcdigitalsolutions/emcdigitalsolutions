@@ -127,9 +127,7 @@
     'footer.big': 'Let\'s create something <em>beautiful</em> together',
     'footer.desc': 'Tailor-made digital solutions for businesses that want to grow. Software development, SaaS and digital strategies from Sicily, for all of Italy.',
     'footer.quicklinks': 'Explore', 'footer.services': 'Services', 'footer.contacts': 'Contact',
-    'footer.privacy': 'Privacy Policy', 'footer.cookie': 'Cookie Policy', 'footer.rights': 'All rights reserved.',
-    'cookie.text': 'This website uses technical cookies to improve your browsing experience. <a href="cookie-policy.html">Read the Cookie Policy</a>',
-    'cookie.accept': 'Accept'
+    'footer.privacy': 'Privacy Policy', 'footer.cookie': 'Cookie Policy', 'footer.rights': 'All rights reserved.'
   };
   var IT = {};
   function cacheIT() {
@@ -259,11 +257,6 @@
       else window.open('https://calendly.com/emcdigitalsolution/30min', '_blank', 'noopener');
     });
   });
-
-  /* ---------------- Cookie ---------------- */
-  var cb = document.getElementById('cookieBanner');
-  if (!store('emc-cookies-accepted')) setTimeout(function () { cb.classList.add('show'); }, 1200);
-  document.getElementById('cookieAccept').addEventListener('click', function () { store('emc-cookies-accepted', 'true'); cb.classList.remove('show'); });
 
   var yr = document.getElementById('year'); if (yr) yr.textContent = new Date().getFullYear();
 

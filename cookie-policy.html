@@ -1,15 +1,8 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MNWXL8RZ4Z"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-MNWXL8RZ4Z');
-    </script>
+    <!-- Consenso cookie: Google Analytics parte solo dopo «Accetta» -->
+    <script src="js/consenso.js" defer></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cookie Policy — EMC Digital Solutions</title>
@@ -321,6 +314,14 @@
             color: var(--accent-vivid);
         }
 
+        .cookie-prefs-btn {
+            display: inline-flex; align-items: center; min-height: 44px; padding: 10px 22px;
+            border-radius: 999px; border: 1.5px solid #e2be78; background: rgba(226,190,120,.08);
+            color: #f5f1e8; font-weight: 600; font-size: .95rem; transition: background .25s, color .25s;
+        }
+        .cookie-prefs-btn:hover { background: #e2be78; color: #1a1408; }
+        .cookie-prefs-btn:focus-visible { outline: 3px solid #f6e7c4; outline-offset: 3px; }
+
         .policy-content .update-date {
             font-size: 0.85rem;
             color: rgba(255,255,255,0.4);
@@ -602,9 +603,9 @@
                         <td data-i18n="cp.table.r1.duration">Persistente</td>
                     </tr>
                     <tr>
-                        <td><code>emc-cookies-accepted</code></td>
+                        <td><code>emc-consenso-cookie</code></td>
                         <td data-i18n="cp.table.r2.type">localStorage</td>
-                        <td data-i18n="cp.table.r2.purpose">Registra l'accettazione del banner informativo sui cookie</td>
+                        <td data-i18n="cp.table.r2.purpose">Memorizza la tua scelta sui cookie di statistica (Google Analytics: accettati o rifiutati) e la data della scelta</td>
                         <td data-i18n="cp.table.r2.duration">Persistente</td>
                     </tr>
                 </tbody>
@@ -614,6 +615,14 @@
 
             <h2 data-i18n="cp.s3.title">3. Cookie di terze parti</h2>
             <p data-i18n="cp.s3.p1">Il sito integra servizi di terze parti che potrebbero installare cookie propri nel browser dell'utente. Questi cookie non sono sotto il controllo diretto di EMC Digital Solutions.</p>
+
+            <h3 data-i18n="cp.s3.ga.title">Google Analytics (solo con il tuo consenso)</h3>
+            <p data-i18n-html="cp.s3.ga.p1.html">Il sito usa Google Analytics 4 per misurare in forma aggregata le visite, <strong>solo se clicchi «Accetta»</strong> nel banner dei cookie. Prima della tua scelta, e se clicchi «Rifiuta», lo script di Google Analytics non viene scaricato e non viene installato alcun cookie di Analytics.</p>
+            <ul>
+                <li data-i18n-html="cp.s3.ga.li1.html">Cookie: <code>_ga</code> e <code>_ga_MNWXL8RZ4Z</code> (durata predefinita di Google: fino a 2 anni)</li>
+                <li data-i18n="cp.s3.ga.li2">Finalità: statistiche aggregate sull'uso del sito</li>
+                <li data-i18n-html="cp.s3.ga.li3.html">Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+            </ul>
 
             <h3 data-i18n="cp.s3.gf.title">Google Fonts</h3>
             <p data-i18n="cp.s3.gf.p1">Il sito carica font dal servizio Google Fonts, che comporta richieste ai server di Google. Google potrebbe raccogliere dati tecnici come l'indirizzo IP dell'utente.</p>
@@ -637,6 +646,8 @@
             </ul>
 
             <h2 data-i18n="cp.s4.title">4. Come disabilitare i cookie</h2>
+            <p data-i18n-html="cp.prefs.p1.html">Puoi dare o ritirare il consenso a Google Analytics in qualsiasi momento con il pulsante qui sotto o dal link «Preferenze cookie» in fondo a ogni pagina. Se ritiri il consenso, Google Analytics non viene più caricato e i cookie <code>_ga</code> presenti nel browser vengono cancellati.</p>
+            <p><button type="button" class="cookie-prefs-btn" data-emc-preferenze-cookie data-i18n="cp.prefs.btn">Preferenze cookie</button></p>
             <p data-i18n="cp.s4.p1">L'utente può gestire i cookie e i dati del localStorage attraverso le impostazioni del proprio browser. Di seguito le istruzioni per i principali browser:</p>
             <ul>
                 <li data-i18n-html="cp.s4.li1.html"><strong>Google Chrome</strong>: Impostazioni &gt; Privacy e sicurezza &gt; Cookie e altri dati dei siti</li>
@@ -651,7 +662,7 @@
             <p data-i18n-html="cp.s5.p1.html">Per maggiori informazioni sul trattamento dei dati personali, consulta la nostra <a href="privacy-policy.html">Privacy Policy</a>.</p>
             <p data-i18n-html="cp.s5.p2.html">Per qualsiasi domanda relativa ai cookie e alle tecnologie di tracciamento, contattaci all'indirizzo: <a href="mailto:info@emcdigitalsolutions.it">info@emcdigitalsolutions.it</a></p>
 
-            <p class="update-date" data-i18n="cp.update">Ultimo aggiornamento: Aprile 2026</p>
+            <p class="update-date" data-i18n="cp.update">Ultimo aggiornamento: Novembre 2026</p>
 
         </div>
     </section>
@@ -747,11 +758,16 @@
                 'cp.table.r1.purpose':'Memorizza la preferenza linguistica dell\'utente (IT o EN)',
                 'cp.table.r1.duration':'Persistente',
                 'cp.table.r2.type':'localStorage',
-                'cp.table.r2.purpose':'Registra l\'accettazione del banner informativo sui cookie',
+                'cp.table.r2.purpose':'Memorizza la tua scelta sui cookie di statistica (Google Analytics: accettati o rifiutati) e la data della scelta',
                 'cp.table.r2.duration':'Persistente',
                 'cp.s2.p2.html':'Questi dati vengono memorizzati esclusivamente nel browser dell\'utente e <strong>non vengono trasmessi</strong> a nessun server esterno. Non consentono in alcun modo l\'identificazione personale dell\'utente.',
                 'cp.s3.title':'3. Cookie di terze parti',
                 'cp.s3.p1':'Il sito integra servizi di terze parti che potrebbero installare cookie propri nel browser dell\'utente. Questi cookie non sono sotto il controllo diretto di EMC Digital Solutions.',
+                'cp.s3.ga.title':'Google Analytics (solo con il tuo consenso)',
+                'cp.s3.ga.p1.html':'Il sito usa Google Analytics 4 per misurare in forma aggregata le visite, <strong>solo se clicchi \u00abAccetta\u00bb</strong> nel banner dei cookie. Prima della tua scelta, e se clicchi \u00abRifiuta\u00bb, lo script di Google Analytics non viene scaricato e non viene installato alcun cookie di Analytics.',
+                'cp.s3.ga.li1.html':'Cookie: <code>_ga</code> e <code>_ga_MNWXL8RZ4Z</code> (durata predefinita di Google: fino a 2 anni)',
+                'cp.s3.ga.li2':'Finalit\u00e0: statistiche aggregate sull\'uso del sito',
+                'cp.s3.ga.li3.html':'Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>',
                 'cp.s3.gf.title':'Google Fonts',
                 'cp.s3.gf.p1':'Il sito carica font dal servizio Google Fonts, che comporta richieste ai server di Google. Google potrebbe raccogliere dati tecnici come l\'indirizzo IP dell\'utente.',
                 'cp.s3.gf.li1':'Finalit\u00e0: Caricamento dei font tipografici',
@@ -765,6 +781,8 @@
                 'cp.s3.cal.li1':'Finalit\u00e0: Prenotazione appuntamenti',
                 'cp.s3.cal.li2.html':'Privacy Policy: <a href="https://calendly.com/privacy" target="_blank" rel="noopener">calendly.com/privacy</a>',
                 'cp.s4.title':'4. Come disabilitare i cookie',
+                'cp.prefs.p1.html':'Puoi dare o ritirare il consenso a Google Analytics in qualsiasi momento con il pulsante qui sotto o dal link \u00abPreferenze cookie\u00bb in fondo a ogni pagina. Se ritiri il consenso, Google Analytics non viene pi\u00f9 caricato e i cookie <code>_ga</code> presenti nel browser vengono cancellati.',
+                'cp.prefs.btn':'Preferenze cookie',
                 'cp.s4.p1':'L\'utente pu\u00f2 gestire i cookie e i dati del localStorage attraverso le impostazioni del proprio browser. Di seguito le istruzioni per i principali browser:',
                 'cp.s4.li1.html':'<strong>Google Chrome</strong>: Impostazioni &gt; Privacy e sicurezza &gt; Cookie e altri dati dei siti',
                 'cp.s4.li2.html':'<strong>Mozilla Firefox</strong>: Impostazioni &gt; Privacy e sicurezza &gt; Cookie e dati dei siti web',
@@ -775,7 +793,7 @@
                 'cp.s5.title':'5. Maggiori informazioni',
                 'cp.s5.p1.html':'Per maggiori informazioni sul trattamento dei dati personali, consulta la nostra <a href="privacy-policy.html">Privacy Policy</a>.',
                 'cp.s5.p2.html':'Per qualsiasi domanda relativa ai cookie e alle tecnologie di tracciamento, contattaci all\'indirizzo: <a href="mailto:info@emcdigitalsolutions.it">info@emcdigitalsolutions.it</a>',
-                'cp.update':'Ultimo aggiornamento: Aprile 2026',
+                'cp.update':'Ultimo aggiornamento: Novembre 2026',
                 'footer.quicklinks':'Link Rapidi','footer.services':'Servizi','footer.legal':'Legale',
                 'footer.desc':'Soluzioni digitali su misura per aziende che vogliono crescere. Sviluppo software, SaaS e strategie digitali dalla Sicilia.',
                 'footer.rights':'EMC Digital Solutions. Tutti i diritti riservati.',
@@ -799,11 +817,16 @@
                 'cp.table.r1.purpose':'Stores the user\'s language preference (IT or EN)',
                 'cp.table.r1.duration':'Persistent',
                 'cp.table.r2.type':'localStorage',
-                'cp.table.r2.purpose':'Records the acceptance of the cookie information banner',
+                'cp.table.r2.purpose':'Stores your choice about statistics cookies (Google Analytics: accepted or rejected) and the date of the choice',
                 'cp.table.r2.duration':'Persistent',
                 'cp.s2.p2.html':'This data is stored exclusively in the user\'s browser and is <strong>not transmitted</strong> to any external server. It does not in any way allow personal identification of the user.',
                 'cp.s3.title':'3. Third-party cookies',
                 'cp.s3.p1':'The site integrates third-party services that may install their own cookies in the user\'s browser. These cookies are not under the direct control of EMC Digital Solutions.',
+                'cp.s3.ga.title':'Google Analytics (only with your consent)',
+                'cp.s3.ga.p1.html':'The site uses Google Analytics 4 to measure visits in aggregate form, <strong>only if you click \u201cAccept\u201d</strong> in the cookie banner. Before you choose, and if you click \u201cReject\u201d, the Google Analytics script is not downloaded and no Analytics cookie is set.',
+                'cp.s3.ga.li1.html':'Cookies: <code>_ga</code> and <code>_ga_MNWXL8RZ4Z</code> (Google default duration: up to 2 years)',
+                'cp.s3.ga.li2':'Purpose: aggregate statistics on the use of the site',
+                'cp.s3.ga.li3.html':'Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>',
                 'cp.s3.gf.title':'Google Fonts',
                 'cp.s3.gf.p1':'The site loads fonts from the Google Fonts service, which involves requests to Google servers. Google may collect technical data such as the user\'s IP address.',
                 'cp.s3.gf.li1':'Purpose: Loading typographic fonts',
@@ -817,6 +840,8 @@
                 'cp.s3.cal.li1':'Purpose: Appointment booking',
                 'cp.s3.cal.li2.html':'Privacy Policy: <a href="https://calendly.com/privacy" target="_blank" rel="noopener">calendly.com/privacy</a>',
                 'cp.s4.title':'4. How to disable cookies',
+                'cp.prefs.p1.html':'You can give or withdraw your consent to Google Analytics at any time with the button below or from the \u201cCookie preferences\u201d link at the bottom of every page. If you withdraw consent, Google Analytics is no longer loaded and any <code>_ga</code> cookies in your browser are deleted.',
+                'cp.prefs.btn':'Cookie preferences',
                 'cp.s4.p1':'Users can manage cookies and localStorage data through their browser settings. Below are instructions for the main browsers:',
                 'cp.s4.li1.html':'<strong>Google Chrome</strong>: Settings &gt; Privacy and security &gt; Cookies and other site data',
                 'cp.s4.li2.html':'<strong>Mozilla Firefox</strong>: Settings &gt; Privacy & Security &gt; Cookies and Site Data',
@@ -827,7 +852,7 @@
                 'cp.s5.title':'5. More information',
                 'cp.s5.p1.html':'For more information on the processing of personal data, see our <a href="privacy-policy.html">Privacy Policy</a>.',
                 'cp.s5.p2.html':'For any questions regarding cookies and tracking technologies, contact us at: <a href="mailto:info@emcdigitalsolutions.it">info@emcdigitalsolutions.it</a>',
-                'cp.update':'Last updated: April 2026',
+                'cp.update':'Last updated: November 2026',
                 'footer.quicklinks':'Quick Links','footer.services':'Services','footer.legal':'Legal',
                 'footer.desc':'Tailored digital solutions for businesses that want to grow. Software development, SaaS and digital strategies from Sicily.',
                 'footer.rights':'EMC Digital Solutions. All rights reserved.',
