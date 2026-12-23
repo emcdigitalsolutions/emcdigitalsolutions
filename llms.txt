@@ -18,6 +18,7 @@
 - Sartonero — gestionale per negozi di abbigliamento (cassa, magazzino per taglie e colori, più punti vendita, gift card, fidelity card), sviluppato da EMC Digital Solutions: https://sartonero.it/
   - Manuale: https://sartonero.it/manuale.html
   - Nota: in passato era chiamato "StockFlow ERP"; le vecchie pagine /stockflowERP/ rimandano ora a sartonero.it.
+- FarmacoFacile — ordini e ricette via WhatsApp per farmacie, parafarmacie e ambulatori: messaggi, foto della ricetta e vocali diventano un ordine chiaro per tutto il banco: https://farmacofacile.it/
 
 ## Risorse didattiche
 - Il viaggio del pacchetto — lezione interattiva e animata (IT/EN) su pila ISO/OSI, incapsulamento, handshake TCP, richiesta e risposta HTTP, HTTPS con TLS 1.3 e attacco man-in-the-middle, con verifica finale: https://www.emcdigitalsolutions.it/didattica/viaggio-del-pacchetto/
