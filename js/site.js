@@ -70,6 +70,8 @@
     'portfolio.sartonero.desc': 'Our management software for clothing stores: point of sale connected to the fiscal printer (Epson and the Axon/Micrelec, Wypos, Posbank family with G100 firmware), stock by size and colour, multiple shops, gift cards and loyalty. Already running in two stores.',
     'portfolio.sartonero.link': 'Discover Sartonero',
     'portfolio.sartonero.rt': 'Connected fiscal printers',
+    'portfolio.farmacofacile.desc': 'Pharmacies and clinics receive their customers\' orders straight on WhatsApp: the customer sends the prescription as a photo, message or voice note, the system reads it automatically and turns it into a clear order for the whole counter, from intake to delivery. No app for customers to install.',
+    'portfolio.farmacofacile.link': 'Discover FarmacoFacile',
     'portfolio.ivoucher.desc': 'A platform for digital gift cards and vouchers with QR for any business: gift cards, multi-use passes and stored-value cards, validated by phone and impossible to use twice, under the shop\'s brand.',
     'portfolio.ivoucher.link': 'Discover iVoucher',
     'portfolio.terredimiele.desc': 'End-to-end project for a Sicilian apiary: showcase website, PDF catalogue, business cards, stand material, branded t-shirt and social media management.',
